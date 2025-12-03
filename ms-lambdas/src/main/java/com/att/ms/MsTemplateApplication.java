@@ -1,4 +1,4 @@
-package com.att.ms_template;
+package com.att.ms;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
